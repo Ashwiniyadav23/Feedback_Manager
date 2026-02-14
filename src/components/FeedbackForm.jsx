@@ -166,10 +166,14 @@ function FeedbackForm({ onFeedbackSubmitted }) {
                             className="form-select"
                         >
                             <option value="">Select a Faculty Member</option>
-                            <option value="Meenakshi">Meenakshi</option>
-                            <option value="Kiranpreet">Kiranpreet</option>
-                            <option value="Karuna">Karuna</option>
+                            <option value="Abhishek">Abhishek</option>
                             <option value="Ashwini">Ashwini</option>
+                            <option value="Shubham">Shubham</option>
+                            <option value="Rinki">Rinki</option>
+                            <option value="Vedwati">Vedwati</option>
+                            <option value="Chhakuli">Chhakuli</option>
+                            <option value="Karuna">Karuna</option>
+                           <option value="Meenakshi">Meenakshi</option>
                             <option value="Pratieksha">Pratieksha</option>
                         </select>
                     </div>
